@@ -1,0 +1,7 @@
+{
+  "name": "Math Solution BD",
+  "description": "Bangladesh's most advanced AI-powered math solution platform.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
